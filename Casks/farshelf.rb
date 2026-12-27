@@ -1,6 +1,6 @@
 cask "farshelf" do
-  version "1.0.0"
-  sha256 "69ccfee0e886438a6f26db8a2465d97603df246af93294b7aff41ae757c21d78"
+  version "1.0.1"
+  sha256 "fb59bf5e03267aa7b66c738846b49e61feb637e23730f0dbc3fbd3fac0f055cb"
 
   url "https://github.com/coshe/farshelf/releases/download/macos-v#{version}/FarShelf-#{version}-universal.dmg"
   name "FarShelf"
